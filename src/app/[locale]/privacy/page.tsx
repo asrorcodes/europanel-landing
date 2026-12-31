@@ -19,7 +19,7 @@ const docs: Record<string, Doc> = {
       {
         h: "Biz kimmiz",
         p: [
-          "Europanel — Fergana (Qo'qon EIZ) sendvich-panel zavodining ichki boshqaruv tizimi va uning mobil/kompyuter ilovalari. Ilovadan zavod xodimlari va hamkorlar foydalanadi; akkauntlarni kompaniya administratori ochadi.",
+          "PAWN Factory — zavodlar uchun buyurtmalar, ishlab chiqarish, ombor va mijozlarni boshqarish ilovasi. Uni yakka tartibdagi dasturchi Asrorbek Valiev (O'zbekiston) ishlab chiqaradi va nashr etadi. Ilovadan zavod xodimlari va hamkorlar foydalanadi; akkauntlarni zavodning administratori ochadi. Foydalanuvchilar kiritgan ishchi ma'lumotlar tegishli zavodga tegishli bo'lib, biz ularni faqat xizmat ko'rsatish uchun qayta ishlaymiz.",
         ],
       },
       {
@@ -66,7 +66,7 @@ const docs: Record<string, Doc> = {
       {
         h: "Кто мы",
         p: [
-          "Europanel — внутренняя система управления завода сэндвич-панелей (Фергана, СЭЗ «Коканд») и её мобильные и десктоп-приложения. Приложением пользуются сотрудники завода и партнёры; учётные записи создаёт администратор компании.",
+          "PAWN Factory — приложение для управления заказами, производством, складом и клиентами на заводах. Его разрабатывает и публикует индивидуальный разработчик Asrorbek Valiev (Узбекистан). Приложением пользуются сотрудники заводов и партнёры; учётные записи создаёт администратор завода. Рабочие данные, которые вносят пользователи, принадлежат соответствующему заводу, а мы обрабатываем их только для предоставления сервиса.",
         ],
       },
       {
@@ -113,7 +113,7 @@ const docs: Record<string, Doc> = {
       {
         h: "Who we are",
         p: [
-          "Europanel is the internal management system of a sandwich-panel factory in Fergana (Kokand FEZ), together with its mobile and desktop apps. The app is used by factory staff and partners; accounts are created by the company administrator.",
+          "PAWN Factory is an app for managing orders, production, warehouse and clients in factories. It is developed and published by an individual developer, Asrorbek Valiev (Uzbekistan). It is used by factory staff and partners; accounts are created by the factory administrator. The business data users enter belongs to their factory, and we process it only to provide the service.",
         ],
       },
       {
